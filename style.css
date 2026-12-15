@@ -1,0 +1,73 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f3ff;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Home Section */
+body > h1,
+body > h2,
+body > p {
+    text-align: center;
+}
+
+body > h1 {
+    color: #7045a5;
+    padding-top: 40px;
+}
+
+/* All Sections */
+section {
+    background-color: white;
+    margin: 25px auto;
+    padding: 25px;
+    width: 85%;
+    max-width: 900px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+section h2 {
+    color: #7045a5;
+    margin-bottom: 15px;
+}
+
+section h3 {
+    margin-top: 15px;
+    color: #513477;
+}
+
+section p,
+section li {
+    margin-bottom: 8px;
+}
+
+section ul {
+    padding-left: 25px;
+}
+
+/* Links */
+a {
+    color: #7045a5;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile View */
+@media (max-width: 600px) {
+    section {
+        width: 95%;
+    }
+}
