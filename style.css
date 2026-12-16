@@ -1,39 +1,100 @@
 
-/* General Styling */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f5f3ff;
-    color: #333;
-    line-height: 1.6;
+html {
+    scroll-behavior: smooth;
 }
 
-/* Home Section */
-body > h1,
-body > h2,
-body > p {
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #444;
+    line-height: 1.7;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 18px 8%;
+    background: #f3edff;
+}
+
+nav h2 {
+    display: none;
+}
+
+nav div {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #51445f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a078d0;
+}
+
+/* Home */
+.hero {
+    background: #f5efff;
+    padding: 55px 30px;
+    margin: 25px auto;
+    width: 90%;
+    max-width: 1100px;
+    border-radius: 18px;
     text-align: center;
 }
 
-body > h1 {
-    color: #7045a5;
-    padding-top: 40px;
+.hero h1 {
+    color: #7652a8;
+    font-size: 36px;
+    margin-bottom: 10px;
 }
 
-/* All Sections */
+.hero h2 {
+    color: #9675c2;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    margin-bottom: 15px;
+}
+
+/* Home button */
+.hero a {
+    display: inline-block;
+    background: #7652a8;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.hero a:hover {
+    background: #9675c2;
+}
+
+/* Sections */
 section {
-    background-color: white;
+    background: #faf8ff;
     margin: 25px auto;
-    padding: 25px;
+    padding: 28px;
     width: 85%;
     max-width: 900px;
-    border-radius: 12px;
-    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    border-radius: 15px;
+    border: 1px solid #e8ddf7;
+    box-shadow: 0 3px 10px rgba(100, 70, 140, 0.08);
 }
 
 section h2 {
@@ -42,8 +103,8 @@ section h2 {
 }
 
 section h3 {
-    margin-top: 15px;
-    color: #513477;
+    color: #7652a8;
+    margin-top: 12px;
 }
 
 section p,
@@ -59,15 +120,39 @@ section ul {
 a {
     color: #7045a5;
     text-decoration: none;
+    font-weight: bold;
 }
 
-a:hover {
-    text-decoration: underline;
+/* Footer */
+footer {
+    text-align: center;
+    background: #f3edff;
+    padding: 18px;
+    margin-top: 25px;
 }
 
-/* Mobile View */
+/* Mobile */
 @media (max-width: 600px) {
+    nav {
+        padding: 15px;
+    }
+
+    nav div {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        width: 94%;
+        padding: 35px 18px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
     section {
-        width: 95%;
+        width: 94%;
+        padding: 20px;
     }
 }
